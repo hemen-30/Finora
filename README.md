@@ -63,6 +63,19 @@ Finora follows a simplified cash-basis bookkeeping approach.
 - Duplicate transaction submissions are prevented.
 - Receipt attachments are private to their respective businesses.
 
+## Known Limitations
+
+Finora's MVP is a simplified bookkeeping system and does not replace professional accounting or tax software. It does not support:
+
+- Inventory tracking or valuation (inventory purchases are treated as cost of sales when paid).
+- Depreciation.
+- Tax calculations or filing.
+- Credit sales, unpaid bills, accounts receivable or payable.
+- Loan accounting.
+- Accrual accounting.
+- Advanced financial statements.
+- Multiple currencies within one business.
+
 ## Project Status
 
 **Currently in development.**
@@ -81,6 +94,7 @@ The project will be organized into separate frontend and backend applications:
 finora/
 ├── client/             # React frontend
 ├── server/             # Express backend
+├── docs/               # Project documentation
 ├── README.md
 └── .gitignore
 ```
@@ -88,6 +102,3 @@ finora/
 ## Future Vision
 
 Finora aims to make financial management more accessible to small and medium-sized businesses through reliable accounting tools and practical AI integration.
-
----
-
